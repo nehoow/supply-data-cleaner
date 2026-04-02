@@ -1,6 +1,0 @@
-order_id,customer_name,product,quantity,price,date,region,revenue
-1001,Alice Santos,Laptop,2,55000,2024-01-15,NCR,110000
-1002,Bob Reyes,Mouse,1,850,2024-01-16,Cebu,850
-1006,Diana Cruz,Mouse,2,850,2024-01-19,Cebu,1700
-1007,Edgar Tan,Keyboard,1,1200,2024-01-20,Unknown,1200
-1008,Fiona Lim,Monitor,2,12000,2024-01-21,Davao,24000
