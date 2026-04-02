@@ -1,0 +1,9 @@
+order_id,customer_name,product,quantity,price,date,region
+1001,Alice Santos,Laptop,2,55000,2024-01-15,NCR
+1002,bob reyes,Mouse,,850,2024-01-16,Cebu
+1003,CHARLIE GO,Keyboard,1,1200,16/01/2024,NCR
+1004,Alice Santos,Monitor,1,12000,,Davao
+1005,,Laptop,3,55000,2024-01-18,NCR
+1006,Diana Cruz,Mouse,2,850,2024-01-19,Cebu
+1007,edgar tan,Keyboard,1,1200,2024-01-20,
+1008,Fiona Lim,Monitor,2,12000,2024-01-21,Davao
